@@ -1,6 +1,6 @@
 # Hi, I'm Wenxu Liu (`RainyMarks`)
 
-Open-source maintainer and security / trustworthy-AI researcher focusing on **defensive network traffic analysis**, **open-source software quality & security**, and **AI-generated media forensics**.
+Open-source maintainer & defensive security researcher | Encrypted traffic analysis, AI forensics (AAAI 2027)
 
 ---
 
